@@ -1,14 +1,14 @@
 //aqui va lo que sale cada dia
 //tipos: "mensaje", "foto", "cancion", "cupon", "frase", "lista", "raspa", "voz", "globos", "puzzle", "pregunta", "carta", "galleta", "quiz", "ruleta", "nieve", "arbol", "carrusel", "candado", "adivina", "planes", "contador", "chat"
-//fotos: guardalas en la carpeta fotos y pon el nombre, ej "fotos/dia3.jpg"
+//fotos: guardalas en la carpeta fotos y pon el nombre, ej "dia3.jpg"
 //canciones: link de spotify o youtube
 
 const dias = {
   1:  { tipo: "foto", titulo: "Nuestro Primer Recuerdo", imagen: "PrimeraFoto.jpeg", texto: "Guardo esta foto con mucho cariño" },
   2:  { tipo: "frase", titulo: "", frase: "No estaba en mis planes enamorarme de ti, pero fuiste la mejor casualidad de mi vida.", autor: "Frida Kahlo", texto: "Esta frase me recuerda que cuando menos lo esperaba, la vida me dio la oportunidad de conocerte." },
   3:  { tipo: "cupon", titulo: "", vale: "Una cita", texto: "El día que tú quieras y donde tú quieras." },
-  4:  { tipo: "foto", titulo: "", imagen: "fotos/MomentoFeliz.jpeg", texto: "Esta foto me recuerda lo bien que la paso contigo en cualquier lado." },
-  5:  { tipo: "cancion", titulo: "", cancion: "Doggy", artista: "Quevedo", audio: "musica/Doggy.m4a", texto: "Cada vez que suena esta canción me acuerdo de ti (con la lengüita fuera)" },
+  4:  { tipo: "foto", titulo: "", imagen: "MomentoFeliz.jpeg", texto: "Esta foto me recuerda lo bien que la paso contigo en cualquier lado." },
+  5:  { tipo: "cancion", titulo: "", cancion: "Doggy", artista: "Quevedo", audio: "Doggy.m4a", texto: "Cada vez que suena esta canción me acuerdo de ti (con la lengüita fuera)" },
   6:  {
     tipo: "lista",
     titulo: "6 días, 6 cosas que me encantan de ti",
@@ -22,10 +22,10 @@ const dias = {
     ],
     texto: "(faltan muchas cosas más JAJAJA)"
   },
-  7:  { tipo: "raspa", titulo: "", imagen: "fotos/FotoFavorita.jpeg", texto: "Esta es mi foto favorita (por ahora)" },
-  8:  { tipo: "voz", titulo: "Mi Momento Favorito del Día", audio: "musica/MomentoFavDia.ogg" },
+  7:  { tipo: "raspa", titulo: "", imagen: "FotoFavorita.jpeg", texto: "Esta es mi foto favorita (por ahora)" },
+  8:  { tipo: "voz", titulo: "Mi Momento Favorito del Día", audio: "MomentoFavDia.wav" },
   9:  { tipo: "globos", titulo: "", palabras: ["Te", "amo", "con", "todo", "mi", "corazón"] },
-  10: { tipo: "puzzle", titulo: "Arma nuestra foto", imagen: "fotos/Rompecabezas.jpeg", texto: "Un pequeño jueguito JAJAJAJA" },
+  10: { tipo: "puzzle", titulo: "Arma nuestra foto", imagen: "Rompecabezas.jpeg", texto: "Un pequeño jueguito JAJAJAJA" },
   11: { tipo: "pregunta", titulo: "", pregunta: "¿Me das un beso cuando nos veamos?", texto: "Sabía que dirías que sí 😘" },
   12: { tipo: "galleta", titulo: "Galleta de la fortuna", fortuna: "Este diciembre vas a recibir muchos besos de alguien que te ama 😘", numeros: "07 · 09 · 26" },
   13: {
@@ -38,7 +38,7 @@ const dias = {
       { pregunta: "¿Quién te ama mucho?", opciones: ["Causa", "Gabriel", "Todas las anteriores"], correcta: 2 }
     ]
   },
-  14: { tipo: "foto", titulo: "", imagen: "fotos/MujerBella.jpeg", animacion: "caida", texto: "Ups, perdón, se me cayó por acá esta foto de la mujer más bella de la galaxia" },
+  14: { tipo: "foto", titulo: "", imagen: "MujerBella.jpeg", animacion: "caida", texto: "Ups, perdón, se me cayó por acá esta foto de la mujer más bella de la galaxia" },
   15: {
     tipo: "ruleta",
     titulo: "Ruleta de premios",
@@ -54,18 +54,18 @@ const dias = {
     premio: 2,
     texto: "Qué suerte tienes 😏 Cóbramelo cuando quieras."
   },
-  16: { tipo: "nieve", titulo: "", imagen: "fotos/FotoBeso.jpeg", placa: "P & G", texto: "Un besito para ti 😘" },
+  16: { tipo: "nieve", titulo: "", imagen: "FotoBeso.jpeg", placa: "P & G", texto: "Un besito para ti 😘" },
   17: { tipo: "arbol", titulo: "Decora el arbolito", palabras: ["bella", "hermosa", "guapa", "radiante", "maravillosa", "increíble", "te amo ❤️"] },
   18: {
     tipo: "carrusel",
     titulo: "Nuestros recuerdos",
     recuerdos: [
-      { archivo: "fotos/Recuerdo1.jpeg", frase: "Nuestra date en Café Europa" },
-      { archivo: "fotos/Recuerdo2.jpeg", frase: "El día que vimos La Isla de las Tentaciones en biblio" },
-      { archivo: "fotos/Recuerdo3.jpeg", frase: "Mis filtros de Snap" },
-      { archivo: "fotos/Recuerdo4.jpeg", frase: "Tus facturas" },
-      { archivo: "fotos/Recuerdo5.mp4", frase: "Dame hombro" },
-      { archivo: "fotos/Recuerdo6.mp4", frase: "Las pupsy patitas JAJAJAJA" }
+      { archivo: "Recuerdo1.jpeg", frase: "Nuestra date en Café Europa" },
+      { archivo: "Recuerdo2.jpeg", frase: "El día que vimos La Isla de las Tentaciones en biblio" },
+      { archivo: "Recuerdo3.jpeg", frase: "Mis filtros de Snap" },
+      { archivo: "Recuerdo4.jpeg", frase: "Tus facturas" },
+      { archivo: "Recuerdo5.mp4", frase: "Dame hombro" },
+      { archivo: "Recuerdo6.mp4", frase: "Las pupsy patitas JAJAJAJA" }
     ]
   },
   19: {
@@ -79,7 +79,7 @@ const dias = {
   20: {
     tipo: "adivina",
     titulo: "Adivina la canción",
-    audio: "musica/AhoraSiempre.m4a",
+    audio: "AhoraSiempre.m4a",
     //inicio: segundo donde empieza el fragmento, segundos: cuanto dura
     inicio: 0,
     segundos: 5,
@@ -147,5 +147,5 @@ const dias = {
     ],
     firma: "Gabriel"
   },
-  25: { tipo: "cancion", titulo: "¡Feliz Navidad, mi amor!", cancion: "Taste", artista: "", audio: "musica/Taste.m4a", texto: "Por último, te regalo tu canción favorita. Te amo" }
+  25: { tipo: "cancion", titulo: "¡Feliz Navidad, mi amor!", cancion: "Taste", artista: "", audio: "Taste.m4a", texto: "Por último, te regalo tu canción favorita. Te amo" }
 };
