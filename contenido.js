@@ -38,7 +38,7 @@ const dias = {
       { pregunta: "¿Quién te ama mucho?", opciones: ["Causa", "Gabriel", "Todas las anteriores"], correcta: 2 }
     ]
   },
-  14: { tipo: "foto", titulo: "", imagen: "MujerBella.jpeg", animacion: "caida", texto: "Ups, perdón, se me cayó por acá esta foto de la mujer más bella de la galaxia" },
+  14: { tipo: "frase", titulo: "", frase: "Solo sé que me pasaría toda una vida así, hablando contigo, follando contigo, soñando contigo, todo contigo.", autor: "Alice Kellen, Todo lo que nunca fuimos", texto: "Esta frase de tu libro favorito me encanta porque me recuerda que quiero todo contigo, y me encantaría tener la oportunidad de intentarlo." },
   15: {
     tipo: "ruleta",
     titulo: "Ruleta de premios",
