@@ -4,7 +4,7 @@ self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 
 self.addEventListener("push", e => {
   e.waitUntil(self.registration.showNotification("Tu calendario de Adviento 🎄", {
-    body: "🎁 Paula, todavía no has abierto tu sorpresa de hoy",
+    body: "Hola Paula, es Gabriel, recuerda que no has abierto tu regalo de hoy 🎁",
     icon: "icono-192.png",
     tag: "adviento-hoy"
   }));
